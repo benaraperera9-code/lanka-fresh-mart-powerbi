@@ -25,7 +25,11 @@
 
 **▶️ Full walkthrough** (press play)
 
-⬇️ DELETE THIS LINE AND DRAG THE VIDEO "lanka-fresh-mart-powerbi.mp4" HERE
+
+
+https://github.com/user-attachments/assets/14ad0099-0bdc-4b20-9148-c8fec759006f
+
+
 
 ---
 
